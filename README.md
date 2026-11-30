@@ -45,11 +45,13 @@ python main.py
 
 ## Assets
 
-- `assets/neon_bg.png` — the background image, included in this repo.
-- `assets/pop.mp3` — paddle hit sound (optional).
-- `assets/score.mp3` — scoring / win sound (optional).
+The game ships with these assets in `assets/`:
 
-The two sounds are not included: without them the game runs normally and stays silent.
+- `assets/neon_bg.png` - the background image.
+- `assets/pop.mp3` - paddle hit sound (8-bit arcade style).
+- `assets/score.mp3` - scoring / win sound (8-bit arcade style).
+
+If any of them is removed, the game still runs: it falls back to the gradient background and plays silently.
 
 ## Screenshots
 
