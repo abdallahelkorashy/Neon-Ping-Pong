@@ -1,1 +1,0 @@
-keeps the assets folder in git; the background image lives here.
